@@ -8,6 +8,5 @@
 <a href="https://github.com/suriya-z/windows-xp-portfolio"><img src="assets/card-03.svg" width="49.5%" alt="03 windows-xp-portfolio (TypeScript): a Windows XP desktop as a portfolio" /></a> <a href="https://github.com/suriya-z/ChatRag"><img src="assets/card-04.svg" width="49.5%" alt="04 ChatRag (JavaScript): RAG-powered AI chatbot platform" /></a>
 <a href="https://github.com/suriya-z/zenith"><img src="assets/card-05.svg" width="49.5%" alt="05 zenith (TypeScript): AI career coach" /></a> <a href="https://github.com/suriya-z/Tradex"><img src="assets/card-06.svg" width="49.5%" alt="06 Tradex (Python): private trading bot" /></a>
 
-<img src="assets/skyline.svg" width="100%" alt="246 contributions in the last year, drawn as a skyline with one tower per day" />
 
 </div>
