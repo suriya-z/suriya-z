@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="assets/chart.svg" width="100%" alt="Contribution chart that comes alive: an agent cursor paints a smiley, writes SURIYA, a second cursor undoes it, then a snake eats every square" />
-<img src="assets/stack.svg" width="100%" alt="Python, TypeScript, React, Next.js, Supabase, Docker, Telegram bots, Vite, Tailwind" />
+<img src="assets/stack.svg" width="100%" alt="LLMs, AI agents, RAG, MCP, embeddings, vector search, fine-tuning, evals, prompt engineering" />
 <img src="assets/works.svg" width="100%" alt="Selected works" />
 
 <a href="https://github.com/suriya-z/save-restricted"><img src="assets/card-01.svg" width="49.5%" alt="01 save-restricted (Python): Telegram restricted-content saver" /></a> <a href="https://github.com/suriya-z/winsur"><img src="assets/card-02.svg" width="49.5%" alt="02 winsur (JavaScript): a notch that shows what every AI coding agent is doing" /></a>
